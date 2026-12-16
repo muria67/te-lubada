@@ -1,0 +1,18 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-slate-50 text-slate-800; }
+html { scroll-behavior: smooth; }
+button, a, input, select { transition: all .2s ease; }
+input:focus, select:focus { outline: none; box-shadow: 0 0 0 2px #C9A24B66; border-color: #C9A24B; }
+.fade-in { animation: fadeUp .35s ease-out both; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.card-hover { transition: transform .2s ease, box-shadow .2s ease; }
+.card-hover:hover { transform: translateY(-3px); box-shadow: 0 10px 25px -10px #0B1F3A55; }
+.dark body { background: #071426; color: #e2e8f0; }
+.dark .bg-white { background: #0f2038; }
+.dark .bg-slate-50, .dark .bg-slate-100, .dark .bg-slate-200 { background: #12305A; }
+.dark .text-navy { color: #C9A24B; }
+.dark .text-slate-500, .dark .text-slate-600, .dark .text-slate-400 { color: #94a3b8; }
+.dark input, .dark select, .dark textarea { background: #0B1F3A; color: #fff; border-color: #334155; }
+.dark .border-b, .dark .border-t { border-color: #1e3a5f; }
+.dark .hover\:bg-slate-100:hover { background: #12305A; }
+.dark .shadow, .dark .shadow-sm { box-shadow: none; }
