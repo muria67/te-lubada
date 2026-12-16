@@ -22,3 +22,4 @@ Sudah: skema DB, login + RBAC (middleware), seed, halaman depan, 3 dashboard (da
 Belum: form booking, CRUD, pembayaran/invoice, housekeeping, grafik, laporan, shadcn UI.
 Catatan: memakai `bcryptjs` (kompatibel di semua OS). QRIS memakai gambar QRIS statis (diunggah Admin) dengan verifikasi manual oleh petugas; belum terhubung ke payment gateway otomatis.
 "# te-lubada" 
+"# te-lubada" 
